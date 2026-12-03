@@ -1,0 +1,3 @@
+interface CalculadoraDeFrete {
+    double calcular();
+}
